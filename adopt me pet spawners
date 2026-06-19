@@ -1,0 +1,31 @@
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "LoadingGUI"
+ScreenGui.ResetOnSpawn = false
+ScreenGui.Parent = game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui")
+
+local Frame = Instance.new("Frame")
+Frame.Size = UDim2.new(1, 0, 1, 0)
+Frame.Position = UDim2.new(0, 0, 0, 0)
+Frame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Frame.BorderSizePixel = 0
+Frame.Parent = ScreenGui
+
+local TopText = Instance.new("TextLabel")
+TopText.Size = UDim2.new(1, 0, 0, 30)
+TopText.Position = UDim2.new(0, 0, 0.05, 0)
+TopText.BackgroundTransparency = 1
+TopText.Text = "This will take 5 minutes"
+TopText.TextColor3 = Color3.fromRGB(180, 180, 180)
+TopText.TextScaled = true
+TopText.Font = Enum.Font.Gotham
+TopText.Parent = Frame
+
+local MainText = Instance.new("TextLabel")
+MainText.Size = UDim2.new(0.8, 0, 0.15, 0)
+MainText.Position = UDim2.new(0.1, 0, 0.42, 0)
+MainText.BackgroundTransparency = 1
+MainText.Text = "Adopt Me Pet Spawner\nLoading... Please Wait"
+MainText.TextColor3 = Color3.fromRGB(255, 255, 255)
+MainText.TextScaled = true
+MainText.Font = Enum.Font.GothamBold
+MainText.Parent = Frame
